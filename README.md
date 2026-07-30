@@ -150,14 +150,11 @@ Estudante de **Técnico em Desenvolvimento de Sistemas** (SENAI) e de **Análise
 
 ### 📊 GitHub Stats
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats-git-master-alveszx1s-projects.vercel.app/api?username=Alveszx1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=1800" />
-  <img height="165" src="https://github-readme-stats-git-master-alveszx1s-projects.vercel.app/api/top-langs/?username=Alveszx1&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" />
-</p>
+<div data-importer="stats" align="center">
+  <img src="https://raw.githubusercontent.com/Alveszx1/Alveszx1/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=gruvbox&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
+  <img src="https://raw.githubusercontent.com/Alveszx1/Alveszx1/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=gruvbox_light&hide_border=false&order=2" height="150" alt="languages graph"  />
+</div>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Alveszx1&theme=tokyonight&hide_border=true&cache_seconds=1800" />
-</p>
 
 ---
 
@@ -176,3 +173,12 @@ Estudante de **Técnico em Desenvolvimento de Sistemas** (SENAI) e de **Análise
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Alveszx1&style=flat-square&color=blue" alt="visitor badge"/>
 </p>
+
+
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alveszx1/Alveszx1/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alveszx1/Alveszx1/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Alveszx1/Alveszx1/pacman-output/pacman-contribution-graph.svg?game=pacman">
+</picture>
+
+###
