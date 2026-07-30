@@ -151,8 +151,8 @@ Estudante de **Técnico em Desenvolvimento de Sistemas** (SENAI) e de **Análise
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Alveszx1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=1800" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alveszx1&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" />
+  <img height="165" src="https://github-readme-stats-git-master-alveszx1s-projects.vercel.app/api?username=Alveszx1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=1800" />
+  <img height="165" src="https://github-readme-stats-git-master-alveszx1s-projects.vercel.app/api/top-langs/?username=Alveszx1&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" />
 </p>
 
 <p align="center">
