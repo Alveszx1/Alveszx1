@@ -30,7 +30,7 @@ Estudante de **Técnico em Desenvolvimento de Sistemas** (SENAI) e de **Análise
 ### 🛠️ Stacks & Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,html,css,nodejs,express,mysql,figma,git,github,azure,postman&perline=8" />
+   <img src="https://skillicons.dev/icons?i=java,kotlin,js,html,css,nodejs,express,mysql,python,figma,git,github,azure,postman&perline=8" />
 </p>
 
 ---
